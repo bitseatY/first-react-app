@@ -1,0 +1,17 @@
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 10vw;
+    gap:10px;
+    background-color: rgb(48, 83, 72);
+    position: fixed;
+    left: 0;
+    height: 100%;
+
+}
+.sidebar p{
+    color: white;
+    font-size: 20px;
+ 
+}
