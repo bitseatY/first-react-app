@@ -10,8 +10,8 @@ import {
 import './Footer.css'
 
 function Footer(){
-    return <div className="container">
-        <div className="links">
+    return  <footer>
+              <div className="links">
       <a href="#"><FontAwesomeIcon icon={faFacebook}/></a>
        <a href="#"><FontAwesomeIcon icon={faXTwitter}/></a>
        <a href="#"><FontAwesomeIcon icon={faLinkedin}/></a>
@@ -23,8 +23,6 @@ function Footer(){
        Copyright 1999-2026 by W3Schools. All Rights Reserved. W3Schools is Powered by W3.CSS.
 
 </p>
-
-
-    </div>
+ </footer>
 }
 export default Footer;

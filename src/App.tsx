@@ -1,15 +1,19 @@
 import './App.css'
 import Header from './Header';
 import Sidebar from './Sidebar';
-import MainContent  from './MainContent';
+import MainContent from './MainContent';
+import Footer from './Footer';
 
 function App(){
    return <div>
-    <Header/>
-    <Sidebar/>
-    <MainContent/>
-    
-   </div>
+          <Header/>
+          <div className='page-layout'>
+           <Sidebar/> 
+           <MainContent/>
+           
+          </div>
+          <Footer/>
+          </div>
         
 }
 export default App ;

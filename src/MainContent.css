@@ -1,18 +1,12 @@
-.container{
-    width: 100%;
-    max-width: 500px;
+
+main {
+    background-image: url("images/lib.jpg");
+    max-width: 1000px;
     padding: 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap:20px;
-    position: absolute;
-    left: 15vw;
-    top:15vh;
+    width: 100%;
+    
 }
-.container img{
-    width: 100%
+main section{
+    background-color: #F5F5DC;
 }
-.container p{
-    font-size: 20px;
-}
+

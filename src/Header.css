@@ -1,7 +1,6 @@
 .navbar{
   display: flex;
-  gap:20px;
-  justify-content: center;
+  justify-content:space-around;
   align-items: center;
   height: 10vh;
   background-color: rgb(48, 83, 72);
@@ -16,4 +15,7 @@
   text-decoration: none;
  
 
+}
+.navbar a:hover{
+  color:rgb(106, 106, 180);
 }
