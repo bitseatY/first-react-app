@@ -1,0 +1,23 @@
+.home{
+    width:100% ;
+    max-width:300px ;
+    background-color: rgb(107, 21, 107);
+    color: white;
+    padding: 20px 0;
+    
+}
+
+.balance{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+.intro{
+    text-align: center;
+}
+.amount{
+    
+    font-size: 25px;
+}
