@@ -25,7 +25,11 @@ function Log(){
 
 
             </ul>
-           <Transactions/>
+           <Transactions transactionList={[{name:'Rent',amount:3349},
+                                           {name:'Transport',amount:800},
+                                           {name:'Groceries',amount:3000},
+                                           {name:'Shopping',amount:3200},
+                                           {name:'Gas',amount:45}]}/>
 
       </div>
 }

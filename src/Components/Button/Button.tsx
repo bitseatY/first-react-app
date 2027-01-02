@@ -1,6 +1,10 @@
 import styles from './Button.module.css'
-function Button(){
-    return <button className={styles.btn}>
+type ButtonProps={
+    onClick:()=>void;
+}
+
+function Button({onClick}:ButtonProps){
+    return <button className={styles.btn} onClick={onClick}>
          Welcome
     </button>
 }

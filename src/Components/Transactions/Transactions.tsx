@@ -1,35 +1,27 @@
 import styles from './Transactions.module.css'
-function Transactions(){
+
+type transaction={
+     name:string;
+     amount:number;
+}
+type TransactionProps={
+       transactionList:transaction[]
+}
+function Transactions({transactionList}:TransactionProps){
     return <div>
          <div className={styles.intro}>
             <p>Latest Transactions</p>
             <p>See all</p>
          </div>
           <ul className={styles.list}>
-                 <li>
-                    <h5>Netflix</h5>
-                    <div className={styles.expense}>- $500.00</div>
-                </li>
-                 <li>
-                    <h5>Salary</h5>
-                    <div className={styles.income} >+ $23,500.00</div>
-                </li>
-                 <li>
-                    <h5>Rent</h5>
-                    <div className={styles.expense}>- $2,500.00</div>
-                </li>
-                 <li>
-                    <h5>Groceries</h5>
-                    <div className={styles.expense}>- $400</div>
-                </li>
-                 <li>
-                    <h5>Transport</h5>
-                    <div className={styles.expense}>- $200</div>
-                </li>
-
-
-
+                {transactionList.map((transaction)=>{
+                    return <li>
+                               <h5>{transaction.name}</h5>
+                                <p>${transaction.amount.toLocaleString()}.00</p>
+                    </li>
+                })}
           </ul>
+          
     </div>
 
 }
